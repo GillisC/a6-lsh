@@ -1,0 +1,15 @@
+for l=0, we got shape: (400000, 20)
+for l=1, we got shape: (400000, 20)
+for l=2, we got shape: (400000, 20)
+for l=3, we got shape: (400000, 20)
+for l=4, we got shape: (400000, 20)
+for l=5, we got shape: (400000, 20)
+for l=6, we got shape: (400000, 20)
+for l=7, we got shape: (400000, 20)
+for l=8, we got shape: (400000, 20)
+for l=9, we got shape: (400000, 20)
+Traceback (most recent call last):
+  File "/data/users/timca/a6-lsh/./assignment6_problem4.py", line 180, in <module>
+    neighbors.append([idx_to_word[i] for i in I][1:4])
+                                              ^
+TypeError: 'NoneType' object is not iterable
